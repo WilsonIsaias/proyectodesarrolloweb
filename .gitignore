@@ -1,0 +1,22 @@
+# No subir dependencias
+node_modules/
+
+# Logs
+npm-debug.log
+yarn-debug.log
+yarn-error.log
+pnpm-debug.log
+
+# Entornos
+.env
+.env.local
+.env.*.local
+
+# Compilados
+dist/
+build/
+.tmp/
+
+# Editor basura
+.vscode/
+.idea/
